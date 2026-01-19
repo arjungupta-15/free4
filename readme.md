@@ -153,17 +153,6 @@ We had a hosts.ini file through which these all playbooks successfully ran
 ✅ SSH key-based authentication  
 ✅ Proper network segmentation  
 
-## Project Structure
 
-```
-free4/
-├── Assignment.docx          # Original assignment document
-├── readme.md               # This documentation
-└── screenshots/            # All project screenshots
-    ├── image1.png         # Folder structure
-    ├── image2.png         # AWS setup
-    ├── ...                # Infrastructure and deployment screenshots
-    └── image53.png        # Final result
-```
 
 This project demonstrates a complete DevOps pipeline for MERN application deployment using modern Infrastructure as Code practices.
